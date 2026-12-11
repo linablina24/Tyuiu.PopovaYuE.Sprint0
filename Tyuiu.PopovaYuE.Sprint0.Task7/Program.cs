@@ -1,7 +1,7 @@
 ﻿using Tyuiu.PopovaYuE.Sprint0.Task7.Lib;
 namespace Tyuiu.PopovaYuE.Sprint0.Task7
 {
-    internal class Program
+    internal class Program 
     {
         static void Main(string[] args)
         {

@@ -1,7 +1,7 @@
 using Tyuiu.PopovaYuE.Sprint0.Task7.Lib;
 namespace Tyuiu.PopovaYuE.Sprint0.Task7.Test
 {
-    public class DataServiceTest
+    public class DataServiceTest 
     {
         [SetUp]
         public void Setup()

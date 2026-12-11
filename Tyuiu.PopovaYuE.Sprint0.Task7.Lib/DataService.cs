@@ -1,6 +1,6 @@
 ﻿namespace Tyuiu.PopovaYuE.Sprint0.Task7.Lib
 {
-    public class DataService
+    public class DataService 
     {
         public static int[] AdditionArrays(int[] numOne, int[] numTwo)
         {
